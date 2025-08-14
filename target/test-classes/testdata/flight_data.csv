@@ -1,0 +1,4 @@
+from,to,departure,return,traveller,airline
+DEL,BOM,2025-09-01,2025-09-10,1 Adult,SpiceJet
+DEL,BLR,2025-09-05,2025-09-15,1 Adult,IndiGo
+DEL,HYD,2025-09-10,2025-09-20,1 Senior,Akasa Air
